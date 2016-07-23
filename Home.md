@@ -12,4 +12,4 @@ var TimeSpan = require('path_to_timespan.js');
 ```
 
 ### To use it into javascript front end site
-Create a new javascript file and copy content without _module.exports = TimeSpan;_
+Create a new javascript file and copy content without these line: _module.exports = TimeSpan;_
