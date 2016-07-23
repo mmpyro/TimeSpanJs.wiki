@@ -14,7 +14,7 @@ var TimeSpan = require('path_to_timespan.js');
 ###Usage
 ```javascript
 var timeSpan = TimeSpan.fromMinutes(30);
-timeSpan.totalMinutes() //30
+timeSpan.totalMinutes //30
 ```
 
 ```javascript
@@ -23,4 +23,16 @@ function timedCount() {
     postMessage(i);
     setTimeout("timedCount()",TimeSpan.fromSeconds(1));
 }
+```
+
+##Date difference
+```javascript
+var now = new Date();
+var future = new Date(now);
+
+future.setMinutes(future.getMinutes()+150);
+var diff = new TimeSpan(future-now);
+
+diff.totalMinutes //150
+diff.totalHours //2
 ```
