@@ -38,6 +38,6 @@ diff.totalMinutes //150
 diff.totalSeconds //9000
 
 diff.hours //2
-diff.minutes //0
+diff.minutes //30
 diff.seconds //0
 ```
