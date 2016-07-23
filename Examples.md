@@ -33,6 +33,11 @@ var future = new Date(now);
 future.setMinutes(future.getMinutes()+150);
 var diff = new TimeSpan(future-now);
 
-diff.totalMinutes //150
 diff.totalHours //2
+diff.totalMinutes //150
+diff.totalSeconds //9000
+
+diff.hours //2
+diff.minutes //0
+diff.seconds //0
 ```
