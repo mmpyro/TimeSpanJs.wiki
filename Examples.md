@@ -18,10 +18,11 @@ timeSpan.totalMinutes //30
 ```
 
 ```javascript
+var timeSpan = TimeSpan.fromSeconds(1);
 function timedCount() {
     i -= 1;
     postMessage(i);
-    setTimeout("timedCount()",TimeSpan.fromSeconds(1));
+    setTimeout("timedCount()",timeSpan.totalMilliseconds);
 }
 ```
 
